@@ -80,18 +80,11 @@ CO-PO-System/
 
 ---
 
-## 🔮 Future Enhancements
-
-* 📡 Cloud-based deployment
-* 🤖 AI-based performance prediction
-* 📱 Mobile dashboard
-* 🔐 Role-based authentication system
-
----
 
 ## 👨‍💻 Author
 
 **Yash Ambole**
+
 Computer Engineering | AI/ML Enthusiast
 
 ---
