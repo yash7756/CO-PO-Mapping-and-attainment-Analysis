@@ -1,0 +1,12 @@
+lo_number,title,description,bloom_level,domain
+1,Data Structure Implementation,Implement and test fundamental data structures including arrays, linked lists, stacks, queues, and trees in a programming language,Apply,Cognitive
+2,Algorithm Development,Design and develop efficient algorithms for sorting, searching, and graph traversal problems,Create,Cognitive
+3,Code Performance Analysis,Analyze time and space complexity of programs and optimize code for better performance,Analyze,Cognitive
+4,Debugging and Testing,Debug programs systematically, write test cases, and verify program correctness,Evaluate,Cognitive
+5,Object-Oriented Programming,Apply OOP principles including classes, inheritance, polymorphism, and design patterns,Apply,Cognitive
+6,File and I/O Operations,Implement file handling operations for reading, writing, and processing data from various file formats,Apply,Psychomotor
+7,Database Integration,Connect to databases, execute SQL queries, and perform CRUD operations using programming interfaces,Apply,Cognitive
+8,GUI Application Development,Develop graphical user interface applications with event-driven programming and user interaction,Create,Psychomotor
+9,Network Programming,Implement client-server applications and handle network communication protocols,Apply,Cognitive
+10,Software Testing,Write and execute unit tests, integration tests, and perform code coverage analysis,Evaluate,Cognitive
+

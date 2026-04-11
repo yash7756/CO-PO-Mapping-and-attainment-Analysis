@@ -1,0 +1,10 @@
+student_id,assessment_name,co_mapped,score,max_score
+2021CS001,Midterm Exam,1,85,100
+2021CS001,Midterm Exam,2,78,100
+2021CS001,Final Exam,1,90,100
+2021CS002,Midterm Exam,1,92,100
+2021CS002,Midterm Exam,2,88,100
+2021CS002,Final Exam,1,94,100
+2021CS003,Midterm Exam,1,75,100
+2021CS003,Midterm Exam,2,70,100
+2021CS003,Final Exam,1,80,100
